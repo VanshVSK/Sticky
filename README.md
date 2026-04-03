@@ -90,10 +90,3 @@
 
 ## 📜 License
 This project is licensed under the MIT License.
-
-## 🤠 Project Admin 
-
-<a href="https://github.com/parasss19"> <img src="https://res.cloudinary.com/dxxeks4o5/image/upload/v1695653091/admin_bdga2f_yla8qm.png" height="80px"/></a>
-
-
-<p align="right">(<a href="#top">Back to top</a>)</p>
